@@ -79,6 +79,8 @@ Please share it among your friend, collegues, students & communities.
 | 8 | [dappkit](https://github.com/taikai/dappkit) | A framework to build web3 dapps with javascript/typescript |
 | 9 | [web3uikit](https://web3uikit.com/) | Lightweight reusable Web3 UI components for dapps developers. Web3UIKit accelerates your dapp development and empowers you to build beautiful dapps. |
 | 10 | [Smile Coin](https://smilecoin.us/sdk) | Convert any platform to web3 with 10 lines of code |
+| 11 | [TxGuard](https://github.com/idioma/txguard) | Open-source (MIT) pre-sign transaction simulation, EIP-712/ERC-4337/EIP-7702 signature firewall, and token honeypot detector for Web3 developers and AI agents across 10 EVM chains and Solana (REST, MCP, A2A). |
+| 12 | [SwapRail](https://github.com/idioma/swaprail) | Open-source (MIT) non-custodial best-price token swap quote and unsigned calldata router across 10 EVM chains with optional live TxGuard pre-sign safety checks (REST, MCP). |
 
 ## Books
 
